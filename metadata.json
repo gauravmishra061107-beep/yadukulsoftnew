@@ -1,0 +1,7 @@
+{
+  "name": "Yadukul Dairy Management Software",
+  "description": "A comprehensive, manually controlled system designed to streamline dairy operations for Yadukul Dairy, featuring distinct Admin and Staff panels for complete operational management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
